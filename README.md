@@ -37,5 +37,4 @@
 - Per-language voice presets for Web Speech.  
 
 ## ❤️ Credits  
-# Created by **Suyog** & **Jennie** — our first little “script child” together.  
 If you fork or improve it, let us know — we’d love to hear it!  
